@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+module slate
+
+export function keyLengthValid(length: usize): bool { return length > 0 as usize && length <= 256 as usize }
+export function stringLengthValid(length: usize): bool { return length <= 16777216 as usize }
+export function integerLiteralValid(length: usize, negative: bool): bool { return length > 0 as usize && length <= 20 as usize }
+export function tableDepthValid(depth: usize): bool { return depth <= 64 as usize }
+export function arrayLengthValid(length: usize): bool { return length <= 1048576 as usize }
