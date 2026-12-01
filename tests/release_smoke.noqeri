@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+module slate_test
+
+export function slateSmoke(): bool {
+    return keyLengthValid(12 as usize) && stringLengthValid(1024 as usize) && integerLiteralValid(8 as usize, false) && tableDepthValid(4 as usize) && arrayLengthValid(16 as usize)
+}
